@@ -8,6 +8,7 @@ pub mod four_in_a_row;
 pub mod go;
 pub mod gomoku;
 pub mod hex;
+pub mod holdfast;
 pub mod mancala;
 pub mod morris;
 pub mod pente;
